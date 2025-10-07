@@ -1,4 +1,4 @@
 #!/bin/bash
 
 # Delete file
-rm -rf /tmp/testfile
+rm -rf /tmp/testfile3
